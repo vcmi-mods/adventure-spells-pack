@@ -48,7 +48,7 @@
 							"type" : "MAGIC_SCHOOL_SKILL",
 							"subtype" : "spellSchool.any",
 							"val" : 1,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY"
 						}
 					}
@@ -70,7 +70,7 @@
 							"type" : "MAGIC_SCHOOL_SKILL",
 							"subtype" : "spellSchool.any",
 							"val" : 1,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY"
 						}
 					}
@@ -92,7 +92,7 @@
 							"type" : "MAGIC_SCHOOL_SKILL",
 							"subtype" : "spellSchool.any",
 							"val" : 2,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY"
 						}
 					}
@@ -114,7 +114,7 @@
 							"type" : "MAGIC_SCHOOL_SKILL",
 							"subtype" : "spellSchool.any",
 							"val" : 3,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY"
 						}
 					}
