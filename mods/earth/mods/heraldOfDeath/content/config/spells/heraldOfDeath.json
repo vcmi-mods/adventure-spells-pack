@@ -47,7 +47,7 @@
 						"ability1A" : {
 							"type" : "MORALE",
 							"val" : 2,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY",
 							"propagator" : "BATTLE_WIDE"
 						}
@@ -69,7 +69,7 @@
 						"ability1A" : {
 							"type" : "MORALE",
 							"val" : 2,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY",
 							"propagator" : "BATTLE_WIDE"
 						}
@@ -91,7 +91,7 @@
 						"ability1A" : {
 							"type" : "MORALE",
 							"val" : 1,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY",
 							"propagator" : "BATTLE_WIDE"
 						}
@@ -113,7 +113,7 @@
 						"ability1A" : {
 							"type" : "MORALE",
 							"val" : 0,
-							"valueType" : "INDEPENDENT_MIN",
+							"valueType" : "AT_MOST",
 							"duration" : "ONE_DAY",
 							"propagator" : "BATTLE_WIDE"
 						}
